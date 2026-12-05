@@ -84,9 +84,7 @@ This dashboard helps explore:
 
 ## Dashboard Preview
 
-Add your dashboard screenshot here:
-
-`![Dashboard Preview]("D:/Hospital Management System/assests/Dashboard.png")`
+![Dashboard Preview](assets/Dashboard.png)
 
 ##  Author
 
