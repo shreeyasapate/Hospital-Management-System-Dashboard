@@ -84,7 +84,7 @@ This dashboard helps explore:
 
 ## Dashboard Preview
 
-![Dashboard Preview](assets/Dashboard.png)
+![Dashboard Preview](assests/Dashboard.png)
 
 ##  Author
 
