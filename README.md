@@ -51,7 +51,7 @@ The dashboard includes:
 
 ## Project Structure
 
-Hospital-Management-System/
+Hospital-Management-System-Dashboard/
 │
 ├── assets/
 │   └── Dashboard.png
