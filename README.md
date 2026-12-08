@@ -51,6 +51,8 @@ The dashboard includes:
 
 ## Project Structure
 
+
+```text
 Hospital-Management-System-Dashboard/
 │
 ├── assets/
@@ -63,7 +65,10 @@ Hospital-Management-System-Dashboard/
 │   └── Hospital Management System.xlsx
 │
 ├── README.md
+│
 └── .gitignore
+```
+
 
 ##  Dataset Information
 
